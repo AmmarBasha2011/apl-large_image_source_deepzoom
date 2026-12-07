@@ -2,7 +2,7 @@
   "name": "large_image_source_deepzoom",
   "package": "large-image-source-deepzoom",
   "version": "1.0.0",
-  "title": "مكتبة large_image_source_deepzoom — مكتبة large_image_source_deepzoom للغة APL للغة APL",
+  "title": "مكتبة large_image_source_deepzoom للغة APL",
   "description": "مكتبة large_image_source_deepzoom للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_deepzoom.",
   "entry": "large_image_source_deepzoom_funcs.py",
   "license": "PSF-2.0",
